@@ -1,1 +1,1 @@
-You must command "pip install Pillow", if not.
+You have to command "pip install Pillow", if not.
