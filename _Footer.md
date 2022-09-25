@@ -5,10 +5,11 @@ WebP is an image file format developed by Google intended as a replacement for J
 
 Reference: https://developers.google.com/speed/webp
 
-# How to Try to Execute Commands(Basic)
+# How to Try to Execute
 ## Simple Method: python  ./convert_img_fmt_to_webp(CUI).py [Recommended]
 
 ## Use Docker 
+### How to Try to Use Docker Commands(Basic)
 #1: docker build ./ -t convert_img_fmt_to_webp_cui
 
 #2: docker images
