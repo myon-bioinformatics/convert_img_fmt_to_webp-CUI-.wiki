@@ -13,5 +13,5 @@ Reference: https://developers.google.com/speed/webp
 #4: docker ps -a
 #5: docker inspect convert_img_fmt_to_webp_docker
 ##[info]Notes yourself "Mounts"["Source"]. For example, "/var/lib/docker/volumes/~#abcd/_data
-#6 docker container prune
+#6: docker container prune
 #Option: sudo sh -c "cd /var/lib/docker/volumes/~#abcd_data; ls -lsa"
