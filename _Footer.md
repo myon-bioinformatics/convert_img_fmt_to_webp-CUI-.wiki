@@ -9,7 +9,7 @@ Reference: https://developers.google.com/speed/webp
 ## Simple Method: python  ./convert_img_fmt_to_webp(CUI).py 
 
 ## GUI version[recommended for Beginners]: [GUI version](https://github.com/myon-bioinformatics/convert_img_fmt_to_webp-GUI-)
-<img src="https://github.com/myon-bioinformatics/scapy_GUI_for_Beginners/blob/main/GUI_IMAGE.webp" width="200">
+<img src="https://github.com/myon-bioinformatics/scapy_GUI_for_Beginners/blob/main/GUI_IMAGE.webp" width="300">
 
 ## Use Docker 
 <img src="https://www.docker.com/wp-content/uploads/2022/03/horizontal-logo-monochromatic-white.png.webp" width="100">
