@@ -9,9 +9,9 @@ Reference: https://developers.google.com/speed/webp
 #1: docker build ./ -t convert_img_fmt_to_webp_cui
 #2: docker images
 #3: docker run --name convert_img_fmt_to_webp_docker -it convert_img_fmt_to_webp_cui:latest
-##  [info](Successed: Convert image files to webp files in img_folder AND print(All Completed!)
+##[info](Successed: Convert image files to webp files in img_folder AND print(All Completed!)
 #4: docker ps -a
 #5: docker inspect convert_img_fmt_to_webp_docker
-##  [info]Notes yourself "Mounts"["Source"]. For example, "/var/lib/docker/volumes/~#abcd/_data
+##[info]Notes yourself "Mounts"["Source"]. For example, "/var/lib/docker/volumes/~#abcd/_data
 #6 docker container prune
 #Option: sudo sh -c "cd /var/lib/docker/volumes/~#abcd_data; ls -lsa"
