@@ -3,11 +3,11 @@ WebP is an image file format developed by Google intended as a replacement for J
 
 ![WebP_IMAGE](https://developers.google.com/static/speed/webp/images/webplogo.png)
 
-- Reference: https://developers.google.com/speed/webp
+__Reference: https://developers.google.com/speed/webp__
 
 # How to Try to Execute
 ## Simple Method: 
-- python convert_img_fmt_to_webp(CUI).py 
+__python convert_img_fmt_to_webp(CUI).py__
 
 ## GUI version[recommended for Beginners]: [GUI version](https://github.com/myon-bioinformatics/convert_img_fmt_to_webp-GUI-)
 <img src="https://github.com/myon-bioinformatics/scapy_GUI_for_Beginners/blob/main/GUI_IMAGE.webp" width="300">
