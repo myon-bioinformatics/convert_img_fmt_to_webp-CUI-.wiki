@@ -16,20 +16,20 @@ WebP is an image file format developed by Google intended as a replacement for J
 <img src="https://www.docker.com/wp-content/uploads/2022/03/horizontal-logo-monochromatic-white.png.webp" width="100">
 
 ### How to Try to Use Docker Commands(Basic)
-#1: docker build ./ -t convert_img_fmt_to_webp_cui
+1. docker build ./ -t convert_img_fmt_to_webp_cui
 
-#2: docker images
+1. docker images
 
-#3: docker run --name convert_img_fmt_to_webp_docker -it convert_img_fmt_to_webp_cui:latest
+1. docker run --name convert_img_fmt_to_webp_docker -it convert_img_fmt_to_webp_cui:latest
 
-##[info](Successed: Convert image files to webp files in img_folder AND print(All Completed!)
+    >__Info__(Successed: Convert image files to webp files in img_folder AND print(All Completed!)
 
-#4: docker ps -a
+1. docker ps -a
 
-#5: docker inspect convert_img_fmt_to_webp_docker
+1. docker inspect convert_img_fmt_to_webp_docker
 
-##[info]Notes yourself "Mounts"["Source"]. For example, "/var/lib/docker/volumes/~#abcd/_data
+    >__Info__ Please Notes yourself "Mounts"["Source"]. For example, "/var/lib/docker/volumes/~#abcd/_data
 
-#6: docker container prune
+1. docker container prune
 
-#Option: sudo sh -c "cd /var/lib/docker/volumes/~#abcd_data; ls -lsa"
+    >__Option__: sudo sh -c "cd /var/lib/docker/volumes/~#abcd_data; ls -lsa"
